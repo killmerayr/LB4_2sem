@@ -1,0 +1,3 @@
+/Users/ray/Proga/LB4/task1/build/CMakeFiles/sync_test.dir
+/Users/ray/Proga/LB4/task1/build/CMakeFiles/edit_cache.dir
+/Users/ray/Proga/LB4/task1/build/CMakeFiles/rebuild_cache.dir
